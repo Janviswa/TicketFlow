@@ -1,0 +1,36 @@
+# TicketFlow Backend Dependencies
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+alembic==1.13.2
+
+# Auth
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.0
+passlib[bcrypt]==1.7.4
+
+# AI / ML — embeddings only (no torch/transformers needed for Groq)
+sentence-transformers==3.1.1
+chromadb==0.5.7
+
+# HTTP (used for Groq API calls)
+httpx==0.27.2
+
+# PDF ingestion
+pypdf==4.3.1
+
+# Utilities
+python-dotenv==1.0.1
+pydantic[email]==2.9.0
+
+typing_extensions>=4.12.2
+
+# Development / Testing
+pytest==8.3.2
+pytest-asyncio==0.23.8
